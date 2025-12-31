@@ -1,8 +1,3 @@
-Absolutely! Here's a **resume-optimized and professional GitHub README** for your web-based currency converter project. It **does not mention YouTube** but clearly shows your skills and implementation.
-
-You can copy this directly to your `README.md`:
-
----
 
 #  Currency Converter (Web)
 
