@@ -62,14 +62,8 @@ currency-converter/
 └── README.md
 ```
 
----
 
-## How to Run
 
-1. Clone the repository:
-git clone https://github.com/your-username/currency-converter.git
-
-2. Open `index.html` in any modern web browser
 
 ## License
 
